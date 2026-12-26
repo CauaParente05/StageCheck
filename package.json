@@ -1,0 +1,24 @@
+{
+  "name": "stagecheck",
+  "license": "MIT",
+  "repository": "github:CauaParente05/StageCheck",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test",
+    "lint": "biome lint --error-on-warnings src tests",
+    "format:check": "biome format src tests",
+    "format": "biome format --write src tests",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3"
+  }
+}

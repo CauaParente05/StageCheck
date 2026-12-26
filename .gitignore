@@ -1,0 +1,34 @@
+# Cofre local e planejamento interno
+/.obsidian/
+/.trash/
+/StageCheck.md
+/PRD.md
+/ARCHITECTURE.md
+/docs/TASKS.md
+/docs/PADROES-DE-CODIGO.md
+/docs/PROMPT-DESENVOLVIMENTO.md
+/docs/adr/0001-servico-web-local.md
+/docs/adr/0002-publicacao-protegida.md
+
+# Instruções e configuração local dos agentes
+/AGENTS.md
+/.codex/
+/.agents/
+
+# Credenciais, chaves privadas e variáveis locais
+.env
+.env.*
+!.env.example
+.npmrc
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Dependências, resultados de testes e logs
+node_modules/
+coverage/
+*.tsbuildinfo
+*.log
